@@ -13,7 +13,7 @@
 ## Latest projects
 
 <!-- latest:start -->
-<p><a href="https://github.com/trism-prism/retro-room"><img src="assets/latest-1.svg" width="33%" alt="retro-room"></a><a href="https://github.com/trism-prism/portfolio-site"><img src="assets/latest-2.svg" width="33%" alt="portfolio-site"></a><a href="https://github.com/trism-prism/tripwire-awareness-dashboard"><img src="assets/latest-3.svg" width="33%" alt="tripwire-awareness-dashboard"></a></p>
+<p><a href="https://github.com/trism-prism/portfolio-site"><img src="assets/latest-1.svg" width="33%" alt="portfolio-site"></a><a href="https://github.com/trism-prism/retro-room"><img src="assets/latest-2.svg" width="33%" alt="retro-room"></a><a href="https://github.com/trism-prism/tripwire-awareness-dashboard"><img src="assets/latest-3.svg" width="33%" alt="tripwire-awareness-dashboard"></a></p>
 <!-- latest:end -->
 
 ## Featured projects
@@ -36,5 +36,5 @@
 ## Activity
 
 <!-- activity:start -->
-<p><img src="assets/activity.svg" width="100%" alt="Contribution mix over the last 12 months: 919 commits (84%), 161 pull requests (15%), 16 issues (1%), 0 code review (0%)."></p>
+<p><img src="assets/activity.svg" width="100%" alt="Contribution mix over the last 12 months: 952 commits (84%), 172 pull requests (15%), 16 issues (1%), 0 code review (0%)."></p>
 <!-- activity:end -->
