@@ -36,5 +36,5 @@
 ## Activity
 
 <!-- activity:start -->
-<p><img src="assets/activity.svg" width="100%" alt="Contribution mix over the last 12 months: 952 commits (84%), 172 pull requests (15%), 16 issues (1%), 0 code review (0%)."></p>
+<p><img src="assets/activity.svg" width="100%" alt="Contribution mix over the last 12 months: 950 commits (84%), 172 pull requests (15%), 16 issues (1%), 0 code review (0%)."></p>
 <!-- activity:end -->
